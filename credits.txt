@@ -30,3 +30,7 @@ https://github.com/google-ai-edge/mediapipe
 图标 · Lucide https://lucide.dev/
 动作卡与封面为生成的示意插图，未用于校准。
 弯举节奏纠错示例 · ./curl-fast.mp4 · Goulart，wger · CC BY-SA 4.0。取自上方哑铃弯举片段，仅为演示将 1.3 秒后的下放部分加速，重新编码为静音视频。
+
+20 项在线教程经哔哩哔哩官方播放器嵌入。版权归原作者所有，视频未下载或随工程分发。播放器说明 https://player.bilibili.com/
+平板哑铃飞鸟 · 健人佳境宝教练 · 42–46.5 秒 · 手动标注两腕间距与肩宽的比值 · https://www.bilibili.com/video/BV18S4y1C7MY/
+坐姿哑铃弯举 · 健身健美宝老师 · 2.5–4.7 秒 · 手动标注第一种双臂同步动作的肘角 · https://www.bilibili.com/video/BV1m64y1t74Z/

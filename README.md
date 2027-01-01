@@ -22,7 +22,7 @@
 
 ## 教程与评分
 
-每个动作提供准备姿势、分步动作、幅度和呼吸提示、两项常见问题及改法。B 站链接仅供外部学习，点击后会打开第三方网站。应用不会将训练视频发送给教程网站。教学链接与自动评分使用的参考轨迹分开维护。
+每个动作提供准备姿势、分步动作、幅度和呼吸提示、两项常见问题及改法。20 项的「动作示范」和「动作教程与纠错」均提供 [B 站官方播放器](https://player.bilibili.com/)。点「在本页播放 B 站视频」才会连接哔哩哔哩，支持全屏。第三方会收到网络请求、IP 等常规访问数据，播放器不获相机和麦克风权限。应用不会将训练视频或成绩发送给它。原站访问限制、网络和浏览器设置可能影响播放。
 
 箭步蹲的站位和步法可对照 [原地分腿蹲](https://coreboundfit.com/technique/split-squat/)、[前跨收回](https://www.strengthlog.com/dumbbell-lunge/) 和 [行走箭步蹲](https://www.strengthlog.com/dumbbell-walking-lunge/)。其他要点参考 [Mayo Clinic 力量训练](https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842?p=1)、[ACE 上斜推举](https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/) 等。
 
@@ -47,10 +47,10 @@
 ## 数据与限制
 
 - 默认只持久化分析结果。在设置中开启录像保存后，新训练结果和录像会写入当前浏览器的 IndexedDB。自选参考只保留轨迹。清理站点数据将同时清除历史。手机与电脑不会同步。
-- 20 个动作中 18 个有内置参考。10 个包含 wger 的开放授权短片，另 8 个来自 StrengthLog 教学动图的测量数据。详见 [来源与许可](credits.txt)。其余 2 项为哑铃飞鸟、坐姿哑铃弯举，默认仅尝试计数、测量和记录节奏，导入合适示范后才计算相似度。
+- 20 个动作均有评分参考。10 个包含 wger 的开放授权短片，可离线播放。8 个使用 StrengthLog 教学动图的测量数据。[哑铃飞鸟](https://www.bilibili.com/video/BV18S4y1C7MY/?t=42) 和 [坐姿哑铃弯举](https://www.bilibili.com/video/BV1m64y1t74Z/?t=2) 使用对应 B 站教程画面的手动关键点标注，仅比较主指标、轨迹和用时。未复制或托管 B 站视频。详见 [来源与许可](credits.txt)。
 - [原地箭步蹲](https://zelda-666.github.io/dumbbell-coach/?motion=13&help=form) 在下蹲和起身期间保持前后站位，站稳再换腿。[前跨箭步蹲](https://zelda-666.github.io/dumbbell-coach/?motion=19&help=form) 迈出的脚收回起点。[行走箭步蹲](https://zelda-666.github.io/dumbbell-coach/?motion=12&help=form) 后腿向前迈，连续前进。交替练习请选自动追踪，每侧蹲起计一次。三种动作各自保存历史，评分不判断步法类别。画面清晰时才依据两脚投影的倾斜度提示复查后脚跟，不扣分。
 - 提拉和“蒙古深蹲”暂对应哑铃罗马尼亚硬拉和保加利亚分腿蹲，请先核对动作。
-- 每个内置参考取一次示范，用 MediaPipe Pose Landmarker Lite 提取关节点（前跨和行走箭步蹲采用单机位三维估计，其余采用二维投影），按转折点分两段，重采样为 21 点。视频导入每秒采样 12 次。速度由主要关节的幅度和用时估算，最快一次为 100%。飞鸟使用腕间距与肩宽比。
+- 每个内置参考取一次示范。除手动标注的两项，其余用 MediaPipe Pose Landmarker Lite 提取关节点（前跨和行走箭步蹲采用单机位三维估计，其余采用二维投影），按转折点分两段，重采样为 21 点。视频导入每秒采样 12 次。速度由主要关节的幅度和用时估算，最快一次为 100%。飞鸟使用腕间距与肩宽比，遮挡、手腕跳动或肩宽估计异常会中断计次。标注时间与测量依据见 bili-references.mjs，执行 node bili-references.mjs --write 可重新生成这两项参考。旧的仅计数记录沿用原状态。
 - 屏幕投影、遮挡、左右侧混淆和体型差异都会影响判断。相似度是启发式比较，没有经过专业准确率验证，不能直接说明姿势安全或发力正确。页面不识别哑铃重量，也不测量米每秒。
 - 封面与动作插图为示意图，不参与轨迹计算。
 
