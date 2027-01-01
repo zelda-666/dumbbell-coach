@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f6f7f9" />
+    <title>哑铃动作教练 · 实时纠错、动作评分与进步追踪</title>
+    <meta name="description" content="使用手机摄像头或导入视频，逐次查看动作评分、扣分原因、纠正建议与训练趋势。训练数据在浏览器本地处理。" />
+    <link rel="icon" href="./mark.svg" />
+    <script type="module" crossorigin src="./index-9vzsRWYl.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-CJLXp3K3.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <button id="brand" aria-label="回到训练台">
+          <img src="./mark.svg" alt="" /><span>哑铃动作教练<small>实时纠错 · 动作评分 · 进步追踪</small></span>
+        </button>
+        <nav></nav>
+        <div class="tools">
+          <button id="guide">
+            <i data-lucide="circle-help"></i><span>使用指南</span></button
+          ><b></b
+          ><button class="icon" aria-label="偏好设置" id="prefs">
+            <i data-lucide="settings"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="app"></main>
+    <dialog><div id="sheet"></div></dialog>
+    <div id="toast" role="status"></div>
+    <input type="file" hidden id="file" accept="video/*" />
+  </body>
+</html>

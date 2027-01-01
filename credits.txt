@@ -1,0 +1,30 @@
+# 哑铃动作教练 参考素材
+
+以下 wger 片段由 Goulart 创作，来源为 wger 的开放动作库。原片与本项目中的剪辑版按 CC BY-SA 4.0 分享。处理包括裁剪时间、缩放、重采样至 12 帧每秒、去除音轨、转码及姿态特征提取。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+StrengthLog 条目仅保存关节测量数据，不随项目分发原始教学动图。
+
+哑铃弯举 · wger · ./0.mp4 · https://wger.de/media/exercise-video/92/4b2bd6aa-6104-48c1-a7db-4a333dc2aff0.mp4
+哑铃卧推 · wger · ./1.mp4 · https://wger.de/media/exercise-video/75/9b11376f-ba10-4e74-b43d-fd22a077e960.mp4
+单臂哑铃划船 · StrengthLog · 数值轨迹 · https://www.strengthlog.com/dumbbell-row/
+高脚杯深蹲 · StrengthLog · 数值轨迹 · https://www.strengthlog.com/goblet-squat/
+俯卧撑 · StrengthLog · 数值轨迹 · https://www.strengthlog.com/push-up/
+颈后哑铃臂屈伸 · wger · ./5.mp4 · https://wger.de/media/exercise-video/211/51160514-031e-45ef-a526-385b7d76dfbd.mp4
+上斜哑铃卧推 · wger · ./6.mp4 · https://wger.de/media/exercise-video/537/e8987644-a057-43e4-a404-b9794dfe23ad.mp4
+俯身哑铃臂屈伸 · wger · ./8.mp4 · https://wger.de/media/exercise-video/655/ccc244f4-5963-40f0-9135-b215c3b173cb.mp4
+凳上臂屈伸 · StrengthLog · 数值轨迹 · https://www.strengthlog.com/bench-dip/
+俯身双臂哑铃划船 · wger · ./10.mp4 · https://wger.de/media/exercise-video/2669/812acc12-bc73-4fed-b00f-732c43dcf369.mp4
+引体向上 · wger · ./11.mp4 · https://wger.de/media/exercise-video/475/11ab2a25-ca6b-481f-9161-1043c17e2534.mp4
+原地箭步蹲 · wger · ./13.mp4 · https://wger.de/media/exercise-video/205/93b5f6bd-bddc-4a47-9a7c-f1be45c52b1c.mp4
+哑铃罗马尼亚硬拉 · StrengthLog · 数值轨迹 · https://www.strengthlog.com/dumbbell-romanian-deadlift/
+保加利亚分腿蹲 · wger · ./15.mp4 · https://wger.de/media/exercise-video/1706/b49070e3-e460-4ad5-be17-fbcaa13ba6e9.mp4
+锤式弯举 · wger · ./16.mp4 · https://wger.de/media/exercise-video/272/90caa959-13da-4620-94cb-d99212158bb8.mp4
+坐姿集中弯举 · StrengthLog · 数值轨迹 · https://www.strengthlog.com/concentration-curl/
+
+Pose Landmarker Lite · Google MediaPipe
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+https://github.com/google-ai-edge/mediapipe
+图标 · Lucide https://lucide.dev/
+动作卡与封面为生成的示意插图，未用于校准。
+弯举节奏纠错示例 · ./curl-fast.mp4 · Goulart，wger · CC BY-SA 4.0。取自上方哑铃弯举片段，仅为演示将 1.3 秒后的下放部分加速，重新编码为静音视频。
