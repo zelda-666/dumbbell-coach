@@ -1,10 +1,28 @@
-# 哑铃动作教练
+# 哑铃动作教练 · Dumbbell Coach
 
-实时纠错 · 动作评分 · 进步追踪
+**用手机检查健身动作，看看哪一次扣了分、扣在哪里、下次怎么改。**
 
-支持 20 个训练动作。打开训练台后，可以先用内置弯举示例体验评分，也可以授权摄像头或导入一段视频。
+打开网页，选好动作，用摄像头实时训练，或导入已经拍好的视频。哑铃动作教练会自动计次，把每次动作的幅度、轨迹和节奏与参考示范对比，给出百分制评分和纠正建议。无需注册，姿态识别在浏览器本地运行，训练视频不会上传。
 
-[![打开训练台](open-coach.svg)](https://zelda-666.github.io/dumbbell-coach/)　[体验扣分示例](https://zelda-666.github.io/dumbbell-coach/?motion=0&help=tempo)
+[![打开训练台](open-coach.svg)](https://zelda-666.github.io/dumbbell-coach/)　[体验哑铃弯举评分](https://zelda-666.github.io/dumbbell-coach/?motion=0&help=tempo)　[看原地箭步蹲纠错图](https://zelda-666.github.io/dumbbell-coach/?motion=13&help=fix)
+
+第一次用可以先点「体验哑铃弯举评分」，不用开摄像头。点开单次评分，看看下放太快会扣多少分，再对照示范看用时差在哪里。
+
+## 20 个训练动作与 40 组纠错图
+
+每个动作都有手机摆放示意、视频教程和两组正误对照图。点击动作名即可查看纠错图。
+
+| 训练部位 | 动作与纠错图 |
+| --- | --- |
+| 胸部 | [哑铃卧推](https://zelda-666.github.io/dumbbell-coach/?motion=1&help=fix)、[俯卧撑](https://zelda-666.github.io/dumbbell-coach/?motion=4&help=fix)、[上斜哑铃卧推](https://zelda-666.github.io/dumbbell-coach/?motion=6&help=fix)、[哑铃飞鸟](https://zelda-666.github.io/dumbbell-coach/?motion=7&help=fix) |
+| 背部 | [单臂哑铃划船](https://zelda-666.github.io/dumbbell-coach/?motion=2&help=fix)、[俯身双臂哑铃划船](https://zelda-666.github.io/dumbbell-coach/?motion=10&help=fix)、[引体向上](https://zelda-666.github.io/dumbbell-coach/?motion=11&help=fix) |
+| 腿部 | [高脚杯深蹲](https://zelda-666.github.io/dumbbell-coach/?motion=3&help=fix)、[行走箭步蹲](https://zelda-666.github.io/dumbbell-coach/?motion=12&help=fix)、[原地箭步蹲](https://zelda-666.github.io/dumbbell-coach/?motion=13&help=fix)、[哑铃罗马尼亚硬拉](https://zelda-666.github.io/dumbbell-coach/?motion=14&help=fix)、[保加利亚分腿蹲](https://zelda-666.github.io/dumbbell-coach/?motion=15&help=fix)、[前跨箭步蹲](https://zelda-666.github.io/dumbbell-coach/?motion=19&help=fix) |
+| 肱二头肌 | [哑铃弯举](https://zelda-666.github.io/dumbbell-coach/?motion=0&help=fix)、[锤式弯举](https://zelda-666.github.io/dumbbell-coach/?motion=16&help=fix)、[坐姿集中弯举](https://zelda-666.github.io/dumbbell-coach/?motion=17&help=fix)、[坐姿哑铃弯举](https://zelda-666.github.io/dumbbell-coach/?motion=18&help=fix) |
+| 肱三头肌 | [颈后哑铃臂屈伸](https://zelda-666.github.io/dumbbell-coach/?motion=5&help=fix)、[俯身哑铃臂屈伸](https://zelda-666.github.io/dumbbell-coach/?motion=8&help=fix)、[凳上臂屈伸](https://zelda-666.github.io/dumbbell-coach/?motion=9&help=fix) |
+
+想看进步时，打开「训练记录」，按动作和重量筛选，再点趋势图上的某一组，就能逐次查看扣分原因。评分受机位和遮挡影响，适合在相同条件下比较自己的训练表现。
+
+**Dumbbell Coach** is a browser-based workout form checker powered by MediaPipe Pose. Use a camera or a recorded video for automatic rep counting, exercise form analysis and per-rep feedback. Track progress across 20 strength exercises. Training videos stay on your device.
 
 ## 本地运行
 

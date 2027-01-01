@@ -7,8 +7,37 @@
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
     <meta name="theme-color" content="#f6f7f9" />
-    <title>哑铃动作教练 · 实时纠错、动作评分与进步追踪</title>
-    <meta name="description" content="使用手机摄像头或导入视频，逐次查看动作评分、扣分原因、纠正建议与训练趋势。训练数据在浏览器本地处理。" />
+    <title>哑铃动作教练 Dumbbell Coach｜健身动作纠错、自动计数与评分</title>
+    <meta name="description" content="用手机摄像头实时检查健身姿势，或导入训练视频逐次分析。支持哑铃卧推、弯举、划船、深蹲、俯卧撑等 20 个动作，提供自动计数、动作评分、40 组纠错图和历史趋势。视频在浏览器本地处理，无需上传。" />
+    <link rel="canonical" href="https://zelda-666.github.io/dumbbell-coach/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://zelda-666.github.io/dumbbell-coach/" />
+    <meta property="og:title" content="哑铃动作教练 Dumbbell Coach｜健身动作纠错、自动计数与评分" />
+    <meta property="og:description" content="用手机摄像头实时检查健身姿势，或导入训练视频逐次分析。支持哑铃卧推、弯举、划船、深蹲、俯卧撑等 20 个动作，提供自动计数、动作评分、40 组纠错图和历史趋势。视频在浏览器本地处理，无需上传。" />
+    <meta property="og:image" content="https://zelda-666.github.io/dumbbell-coach/cover.webp" />
+    <meta property="og:image:alt" content="哑铃弯举动作示意" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "哑铃动作教练",
+  "alternateName": "Dumbbell Coach",
+  "url": "https://zelda-666.github.io/dumbbell-coach/",
+  "inLanguage": "zh-CN",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "description": "用手机摄像头实时检查健身姿势，或导入训练视频逐次分析。支持哑铃卧推、弯举、划船、深蹲、俯卧撑等 20 个动作，提供自动计数、动作评分、40 组纠错图和历史趋势。视频在浏览器本地处理，无需上传。",
+  "featureList": [
+    "摄像头实时姿态识别",
+    "导入训练视频",
+    "自动计次和逐次评分",
+    "动作纠错图",
+    "训练历史与进步趋势"
+  ]
+}
+    </script>
     <link rel="icon" href="./mark.svg" />
     <script type="module" crossorigin src="./index-Boqm4uuy.js"></script>
     <link rel="stylesheet" crossorigin href="./index-DLj-YQTU.css">
@@ -30,7 +59,13 @@
         </div>
       </div>
     </header>
-    <main class="wrap" id="app"></main>
+    <main class="wrap" id="app">
+      <noscript>
+        <h1>哑铃动作教练 · Dumbbell Coach</h1>
+        <p>通过摄像头或已有视频分析哑铃卧推、弯举、深蹲等 20 个动作，查看每次动作的评分和纠错建议。训练视频留在本机。</p>
+        <p>请启用 JavaScript 使用姿态识别，或先阅读<a href="https://github.com/zelda-666/dumbbell-coach#readme">项目介绍与动作列表</a>。</p>
+      </noscript>
+    </main>
     <dialog><div id="sheet"></div></dialog>
     <div id="toast" role="status"></div>
     <input type="file" hidden id="file" accept="video/*" />
