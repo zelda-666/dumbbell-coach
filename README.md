@@ -22,7 +22,11 @@
 
 ## 教程与评分
 
-每个动作提供准备姿势、分步动作、幅度和呼吸提示、两项常见问题及改法。20 项的「动作示范」和「动作教程与纠错」均提供 [B 站官方播放器](https://player.bilibili.com/)。点「在本页播放 B 站视频」才会连接哔哩哔哩，支持全屏。第三方会收到网络请求、IP 等常规访问数据，播放器不获相机和麦克风权限。应用不会将训练视频或成绩发送给它。原站访问限制、网络和浏览器设置可能影响播放。
+选「机位与教程 → 纠错图」，或从「动作示范」进入。每个动作有两组红绿对照，圆圈标出重点，箭头表示移动方向。[原地箭步蹲纠错图](https://zelda-666.github.io/dumbbell-coach/?motion=13&help=fix) 可直接打开。图是教学示意，不能据此断定每个自查项都被检测到。
+
+实时训练与历史复盘根据扣分项展示本次与参考的角度、腕距、相对轨迹或阶段用时。路径图中的圆圈表示偏差较大的时刻，辅助关节对照显示选中时刻的读数。评分计算沿用原有规则。
+
+每个动作提供准备姿势、分步动作、幅度和呼吸提示、两项常见问题及改法。20 项的「动作示范」和「动作教程」均提供 [B 站官方播放器](https://player.bilibili.com/)。点「在本页播放 B 站视频」才会连接哔哩哔哩，支持全屏。第三方会收到网络请求、IP 等常规访问数据，播放器不获相机和麦克风权限。应用不会将训练视频或成绩发送给它。原站访问限制、网络和浏览器设置可能影响播放。
 
 箭步蹲的站位和步法可对照 [原地分腿蹲](https://coreboundfit.com/technique/split-squat/)、[前跨收回](https://www.strengthlog.com/dumbbell-lunge/) 和 [行走箭步蹲](https://www.strengthlog.com/dumbbell-walking-lunge/)。其他要点参考 [Mayo Clinic 力量训练](https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842?p=1)、[ACE 上斜推举](https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/) 等。
 
